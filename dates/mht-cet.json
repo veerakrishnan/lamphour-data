@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "exam": "mht-cet",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "pcb-1",
+      "kind": "exam",
+      "label": "MHT CET (PCB) first attempt",
+      "date": "2027-04-08",
+      "days": [
+        "2027-04-08",
+        "2027-04-09",
+        "2027-04-10",
+        "2027-04-11",
+        "2027-04-12",
+        "2027-04-13"
+      ],
+      "expected": null,
+      "dateStatus": "tentative",
+      "sourceUrl": "https://news.careers360.com/mht-cet-exam-dates-2027-time-table-out-pcm-pcb-mba-llb-bba-mca-bbm-pgdm-pgcm-gnm-april-may-both-attempts-maharashtra-cell",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "State CET Cell notice of 16 Nov 2026, as reported"
+    },
+    {
+      "key": "pcm-1",
+      "kind": "exam",
+      "label": "MHT CET (PCM) first attempt",
+      "date": "2027-04-16",
+      "days": [
+        "2027-04-16",
+        "2027-04-17",
+        "2027-04-18",
+        "2027-04-19",
+        "2027-04-20",
+        "2027-04-21",
+        "2027-04-22",
+        "2027-04-23",
+        "2027-04-24",
+        "2027-04-25",
+        "2027-04-26"
+      ],
+      "expected": null,
+      "dateStatus": "tentative",
+      "sourceUrl": "https://news.careers360.com/mht-cet-exam-dates-2027-time-table-out-pcm-pcb-mba-llb-bba-mca-bbm-pgdm-pgcm-gnm-april-may-both-attempts-maharashtra-cell",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "pcb-2",
+      "kind": "exam",
+      "label": "MHT CET (PCB) second attempt",
+      "date": "2027-05-06",
+      "days": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08"
+      ],
+      "expected": null,
+      "dateStatus": "tentative",
+      "sourceUrl": "https://www.pw.live/msbshse/exams/mht-cet-2027-exam-date-out",
+      "sourceName": "Physics Wallah",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "one portal swaps the two second-attempt windows"
+    },
+    {
+      "key": "pcm-2",
+      "kind": "exam",
+      "label": "MHT CET (PCM) second attempt",
+      "date": "2027-05-10",
+      "days": [
+        "2027-05-10",
+        "2027-05-11",
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "expected": null,
+      "dateStatus": "tentative",
+      "sourceUrl": "https://www.pw.live/msbshse/exams/mht-cet-2027-exam-date-out",
+      "sourceName": "Physics Wallah",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "one portal swaps the two second-attempt windows"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "exam": "srmjeee",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "form-close-1",
+      "kind": "form-close",
+      "label": "SRMJEEE Phase 1 application closes",
+      "date": "2027-04-02",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://news.careers360.com/srmjeee-2027-exam-dates-out-2-phases-only-registration-begins-srm-university-application-srmist-edu-in-btech-admissions",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "the article's own dates conflict; confirm on srmist.edu.in"
+    },
+    {
+      "key": "phase-1",
+      "kind": "exam",
+      "label": "SRMJEEE Phase 1",
+      "date": "2027-04-17",
+      "days": [
+        "2027-04-17",
+        "2027-04-18"
+      ],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://news.careers360.com/srmjeee-2027-exam-dates-out-2-phases-only-registration-begins-srm-university-application-srmist-edu-in-btech-admissions",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "confirm on srmist.edu.in"
+    },
+    {
+      "key": "form-close-2",
+      "kind": "form-close",
+      "label": "SRMJEEE Phase 2 application closes",
+      "date": "2027-06-04",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://engineering.careers360.com/articles/srmjeee-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "confirm on srmist.edu.in"
+    },
+    {
+      "key": "phase-2",
+      "kind": "exam",
+      "label": "SRMJEEE Phase 2",
+      "date": "2027-06-19",
+      "days": [
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://engineering.careers360.com/articles/srmjeee-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "confirm on srmist.edu.in"
+    }
+  ]
+}

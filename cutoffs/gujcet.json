@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "exam": "gujcet",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Closing merit rank, general",
+  "unit": "rank",
+  "outOf": null,
+  "note": "ACPC Gujarat publishes college-wise closing ranks. The merit formula is not confirmed.",
+  "series": [
+    {
+      "label": "LD College of Engineering · Computer",
+      "years": [
+        {
+          "year": 2026,
+          "value": "557 (round 1)",
+          "sourceUrl": "https://engineering.careers360.com/articles/gujcet-2026-cutoff-category-wise",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "597 (mock round)",
+          "sourceUrl": "https://news.careers360.com/gujcet-cut-off-2025-for-cse-btech-top-engineering-colleges-gec-gujarat-out-alter-choices-nirma-mock-result-final-merit/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

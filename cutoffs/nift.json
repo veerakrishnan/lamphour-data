@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "exam": "nift",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Closing rank, open",
+  "unit": "rank",
+  "outOf": null,
+  "note": "NIFT has no marks cut-off; seats go by rank.",
+  "series": [
+    {
+      "label": "NIFT Delhi · B.Des Fashion Design",
+      "years": [
+        {
+          "year": 2024,
+          "value": "160",
+          "sourceUrl": "https://news.careers360.com/nift-cut-off-2025-bdesign-dip-campuses-last-2-years-delhi-mumbai-hyderabad-top-kannur-kolkata-chennai-bengaluru-cutoffs/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "112",
+          "sourceUrl": "https://news.careers360.com/nift-cut-off-2025-bdesign-dip-campuses-last-2-years-delhi-mumbai-hyderabad-top-kannur-kolkata-chennai-bengaluru-cutoffs/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

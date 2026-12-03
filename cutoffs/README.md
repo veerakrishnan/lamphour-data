@@ -33,4 +33,4 @@ One file per exam: `cutoffs/<exam-id>.json`. Official sources only: a year is sh
 - `kind`: `qualifying` (one official line), `examples` (college-wise, labelled examples) or `none`.
 - `value` is text as published. `null` means not out yet.
 - `comparable` is false for a year whose pattern or total marks changed.
-- No file here holds a figure yet. Each one is added after it is read from its official page.
+- `official` is true only when the figure was read on the exam body's own page. A figure with `official: false` came from a news portal and is not shown by the app until it is checked.

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "exam": "tg-eapcet",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "qualifying",
+  "title": "To qualify",
+  "unit": "marks",
+  "outOf": 160,
+  "note": "25% of the paper; no minimum for SC and ST. The same every year. College seats go by closing ranks.",
+  "series": [
+    {
+      "label": "General",
+      "years": [
+        {
+          "year": 2026,
+          "value": "40",
+          "sourceUrl": "https://engineering.careers360.com/articles/ts-eamcet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

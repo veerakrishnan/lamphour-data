@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "exam": "jee-main",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "city-slip-1",
+      "kind": "city-slip",
+      "label": "JEE Main Session 1 city slip",
+      "date": "2026-12-30",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://jeemain.nta.nic.in/",
+      "sourceName": "NTA",
+      "official": true,
+      "checkedOn": "2026-12-04",
+      "note": "from the LampHour pack: NTA information bulletin and public notice of 24 Oct 2026"
+    },
+    {
+      "key": "admit-card-1",
+      "kind": "admit-card",
+      "label": "JEE Main Session 1 admit card",
+      "date": "2027-01-13",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://jeemain.nta.nic.in/",
+      "sourceName": "NTA",
+      "official": true,
+      "checkedOn": "2026-12-04",
+      "note": "from the LampHour pack: NTA information bulletin of 24 Oct 2026"
+    },
+    {
+      "key": "session-1",
+      "kind": "exam",
+      "label": "JEE Main Session 1",
+      "date": "2027-01-20",
+      "days": [
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-28"
+      ],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://jeemain.nta.nic.in/",
+      "sourceName": "NTA",
+      "official": true,
+      "checkedOn": "2026-12-04",
+      "note": "from the LampHour pack: NTA information bulletin of 24 Oct 2026"
+    },
+    {
+      "key": "session-2",
+      "kind": "exam",
+      "label": "JEE Main Session 2",
+      "date": "2027-04-02",
+      "days": [
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-04-05",
+        "2027-04-06",
+        "2027-04-07"
+      ],
+      "expected": "2027-04",
+      "dateStatus": "official",
+      "sourceUrl": "https://www.pw.live/news/nta-jee-main-2027-session-2-exam-dates-out",
+      "sourceName": "Physics Wallah",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "reported as NTA's revised calendar; not yet read on the NTA site"
+    }
+  ]
+}

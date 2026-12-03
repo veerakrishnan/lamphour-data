@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "exam": "iiser-iat",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Closing rank, general, round 1",
+  "unit": "rank",
+  "outOf": null,
+  "note": "The closing rank grows about five times between round 1 and the last rounds.",
+  "series": [
+    {
+      "label": "IISER Pune · BS-MS",
+      "years": [
+        {
+          "year": 2026,
+          "value": "263",
+          "sourceUrl": "https://engineering.careers360.com/articles/iiser-cut-off-marks-2025",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "355",
+          "sourceUrl": "https://www.collegepravesh.com/cutoff/iiser-pune-cutoff-2025/",
+          "sourceName": "College Pravesh",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "259",
+          "sourceUrl": "https://engineering.careers360.com/articles/iiser-cut-off-marks-2025",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

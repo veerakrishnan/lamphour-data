@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "exam": "kcet",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Closing rank, GM, round 1",
+  "unit": "rank",
+  "outOf": null,
+  "note": "The rank is made from 50% KCET and 50% PUC or Class 12 PCM marks.",
+  "series": [
+    {
+      "label": "RVCE Bengaluru · Computer Science",
+      "years": [
+        {
+          "year": 2026,
+          "value": "144",
+          "sourceUrl": "https://engineering.careers360.com/articles/rvce-kcet-cutoff-2026-check-rank-for-cse-ai-ece-and-other-top-branches",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "290",
+          "sourceUrl": "https://www.collegedekho.com/articles/rv-college-of-engineering-kcet-cutoff-trends/",
+          "sourceName": "CollegeDekho",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "242",
+          "sourceUrl": "https://www.collegedekho.com/articles/rv-college-of-engineering-kcet-cutoff-trends/",
+          "sourceName": "CollegeDekho",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "158",
+          "sourceUrl": "https://www.collegedekho.com/articles/rv-college-of-engineering-kcet-cutoff-trends/",
+          "sourceName": "CollegeDekho",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

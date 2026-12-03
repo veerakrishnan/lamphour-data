@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "exam": "nest",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Minimum admissible percentile, General",
+  "unit": "percentile",
+  "outOf": null,
+  "note": "The rule changes each year, so years are not comparable. There are also minimum scores in each section.",
+  "series": [
+    {
+      "label": "General",
+      "years": [
+        {
+          "year": 2026,
+          "value": "80",
+          "sourceUrl": "https://university.careers360.com/articles/nest-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false
+        },
+        {
+          "year": 2025,
+          "value": "95",
+          "sourceUrl": "https://university.careers360.com/articles/nest-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false
+        },
+        {
+          "year": 2023,
+          "value": "90",
+          "sourceUrl": "https://university.careers360.com/articles/nest-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false
+        }
+      ]
+    }
+  ]
+}

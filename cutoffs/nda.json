@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "exam": "nda",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "qualifying",
+  "title": "Written exam and final selection",
+  "unit": "marks",
+  "outOf": null,
+  "note": "Written is out of 900; final is out of 1800 and includes the SSB interview. From NDA II 2025 there are separate figures for men (M) and women (F).",
+  "series": [
+    {
+      "label": "Written exam (out of 900)",
+      "years": [
+        {
+          "year": 2026,
+          "value": "207.83 (M) / 287.01 (F)",
+          "sourceUrl": "https://shop.ssbcrack.com/blogs/blog/upsc-publishes-nda-and-naval-academy-examination-i-2026-official-cut-off-marks",
+          "sourceName": "SSBCrack",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2026",
+          "note": "from one blog; looks low; check against the UPSC PDF"
+        },
+        {
+          "year": 2025,
+          "value": "304.90 (M) / 358.84 (F)",
+          "sourceUrl": "https://www.upsc.gov.in/sites/default/files/CutOffMarks-NDA-NA-II-2025-Engl-100426.pdf",
+          "sourceName": "UPSC",
+          "official": true,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2025"
+        },
+        {
+          "year": 2025,
+          "value": "334",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2025"
+        },
+        {
+          "year": 2024,
+          "value": "305",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2024"
+        },
+        {
+          "year": 2024,
+          "value": "291",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2024"
+        },
+        {
+          "year": 2023,
+          "value": "292",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2023"
+        },
+        {
+          "year": 2023,
+          "value": "301",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2023"
+        },
+        {
+          "year": 2022,
+          "value": "316",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2022"
+        },
+        {
+          "year": 2022,
+          "value": "360",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2022"
+        }
+      ]
+    },
+    {
+      "label": "Final (out of 1800)",
+      "years": [
+        {
+          "year": 2026,
+          "value": "557.00 (M) / 649.18 (F)",
+          "sourceUrl": "https://shop.ssbcrack.com/blogs/blog/upsc-publishes-nda-and-naval-academy-examination-i-2026-official-cut-off-marks",
+          "sourceName": "SSBCrack",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2026",
+          "note": "from one blog; looks low; check against the UPSC PDF"
+        },
+        {
+          "year": 2025,
+          "value": "666.01 (M) / 737.40 (F)",
+          "sourceUrl": "https://www.upsc.gov.in/sites/default/files/CutOffMarks-NDA-NA-II-2025-Engl-100426.pdf",
+          "sourceName": "UPSC",
+          "official": true,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2025"
+        },
+        {
+          "year": 2025,
+          "value": "669 or 699 (portals conflict)",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2025"
+        },
+        {
+          "year": 2024,
+          "value": "673",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2024"
+        },
+        {
+          "year": 2024,
+          "value": "654",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2024"
+        },
+        {
+          "year": 2023,
+          "value": "656",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2023"
+        },
+        {
+          "year": 2023,
+          "value": "664",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2023"
+        },
+        {
+          "year": 2022,
+          "value": "678",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA II 2022"
+        },
+        {
+          "year": 2022,
+          "value": "720",
+          "sourceUrl": "https://competition.careers360.com/articles/nda-cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "label": "NDA I 2022"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "exam": "jee-advanced",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "qualifying",
+  "title": "To be in the rank list",
+  "unit": "aggregate marks",
+  "outOf": 360,
+  "note": "Qualifying is not a seat. The mark moves a lot with paper difficulty, so years are not a trend. There is also a minimum in each subject.",
+  "series": [
+    {
+      "label": "Common rank list",
+      "years": [
+        {
+          "year": 2026,
+          "value": "92",
+          "sourceUrl": "https://jeeadv.ac.in/documents/Result2026PressRelease.pdf",
+          "sourceName": "IIT (JEE Advanced)",
+          "official": true,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "74",
+          "sourceUrl": "https://engineering.careers360.com/articles/jee-advanced-qualifying-marks-2026-category-wise-passing-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "109",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "86",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false,
+          "note": "total marks for this year not confirmed"
+        },
+        {
+          "year": 2022,
+          "value": "55",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false,
+          "note": "total marks for this year not confirmed"
+        }
+      ]
+    },
+    {
+      "label": "OBC-NCL and EWS",
+      "years": [
+        {
+          "year": 2026,
+          "value": "82",
+          "sourceUrl": "https://jeeadv.ac.in/documents/Result2026PressRelease.pdf",
+          "sourceName": "IIT (JEE Advanced)",
+          "official": true,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "66",
+          "sourceUrl": "https://engineering.careers360.com/articles/jee-advanced-qualifying-marks-2026-category-wise-passing-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "98",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "77",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false,
+          "note": "total marks for this year not confirmed"
+        },
+        {
+          "year": 2022,
+          "value": "50",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false,
+          "note": "total marks for this year not confirmed"
+        }
+      ]
+    },
+    {
+      "label": "SC, ST and PwD",
+      "years": [
+        {
+          "year": 2026,
+          "value": "46",
+          "sourceUrl": "https://jeeadv.ac.in/documents/Result2026PressRelease.pdf",
+          "sourceName": "IIT (JEE Advanced)",
+          "official": true,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "37",
+          "sourceUrl": "https://engineering.careers360.com/articles/jee-advanced-qualifying-marks-2026-category-wise-passing-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "54",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "43",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false,
+          "note": "total marks for this year not confirmed"
+        },
+        {
+          "year": 2022,
+          "value": "28",
+          "sourceUrl": "https://www.pw.live/iit-jee/exams/jee-advanced-category-wise-last-5-year-cutoff",
+          "sourceName": "Physics Wallah",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": false,
+          "note": "total marks for this year not confirmed"
+        }
+      ]
+    }
+  ]
+}

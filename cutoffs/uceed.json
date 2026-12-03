@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "exam": "uceed",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "qualifying",
+  "title": "Part A: mean and standard deviation",
+  "unit": "marks (mean / standard deviation)",
+  "outOf": null,
+  "note": "IIT Bombay sets each category's Part A cut-off from the mean and standard deviation. Seats go by closing ranks.",
+  "series": [
+    {
+      "label": "All candidates",
+      "years": [
+        {
+          "year": 2026,
+          "value": "70.86 / 25.77",
+          "sourceUrl": "https://design.careers360.com/articles/uceed-part-a-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "61.50 / 25.69",
+          "sourceUrl": "https://design.careers360.com/articles/uceed-part-a-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "43.91 / 23.03",
+          "sourceUrl": "https://design.careers360.com/articles/uceed-part-a-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "57.63 / 24.52",
+          "sourceUrl": "https://design.careers360.com/articles/uceed-part-a-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "69.54 / 31.02",
+          "sourceUrl": "https://design.careers360.com/articles/uceed-part-a-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

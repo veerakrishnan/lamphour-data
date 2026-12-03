@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "exam": "comedk",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "form-open",
+      "kind": "form-open",
+      "label": "COMEDK UGET registration opens",
+      "date": null,
+      "days": [],
+      "expected": "2027-02",
+      "dateStatus": "expected",
+      "sourceUrl": "https://engineering.careers360.com/articles/comedk-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "exam",
+      "kind": "exam",
+      "label": "COMEDK UGET",
+      "date": null,
+      "days": [],
+      "expected": "2027-05",
+      "dateStatus": "expected",
+      "sourceUrl": "https://engineering.careers360.com/articles/comedk-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "2026 was 9 May"
+    }
+  ]
+}

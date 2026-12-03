@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "exam": "bitsat",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Final cut-off score, B.E. Computer Science",
+  "unit": "score",
+  "outOf": 390,
+  "note": "BITSAT has no single cut-off. Each campus and course has its own, and Computer Science is the highest. The official list is at https://admissions.bits-pilani.ac.in/FD/BITSAT_cutOffs.html",
+  "series": [
+    {
+      "label": "BITS Pilani · Computer Science",
+      "years": [
+        {
+          "year": 2026,
+          "value": "308",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-2026-cutoff-out",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "304",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-2026-cutoff-out",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "327",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "331",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "320",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    },
+    {
+      "label": "BITS Goa · Computer Science",
+      "years": [
+        {
+          "year": 2026,
+          "value": "274",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-2026-cutoff-out",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "274",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-2026-cutoff-out",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "301",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "another report gives 270"
+        },
+        {
+          "year": 2023,
+          "value": "295",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "286",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    },
+    {
+      "label": "BITS Hyderabad · Computer Science",
+      "years": [
+        {
+          "year": 2026,
+          "value": "272",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-2026-cutoff-out",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "270",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-2026-cutoff-out",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "298",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "284",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "279",
+          "sourceUrl": "https://engineering.careers360.com/articles/bitsat-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

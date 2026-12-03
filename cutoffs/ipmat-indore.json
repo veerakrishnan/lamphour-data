@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "exam": "ipmat-indore",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "qualifying",
+  "title": "For an interview call",
+  "unit": "marks: Quant short answer (of 60) / Quant MCQ (of 120) / Verbal (of 180)",
+  "outOf": null,
+  "note": "All three sections must be cleared. This is the line for an interview call, not for admission.",
+  "series": [
+    {
+      "label": "General",
+      "years": [
+        {
+          "year": 2026,
+          "value": "28 / 27 / 111",
+          "sourceUrl": "https://www.careerlauncher.com/blogs/ipm/iim-indore-ipmat-cutoff/",
+          "sourceName": "Career Launcher",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "24 / 28 / 112",
+          "sourceUrl": "https://www.careerlauncher.com/blogs/ipm/iim-indore-ipmat-cutoff/",
+          "sourceName": "Career Launcher",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "24 / 35 / 113",
+          "sourceUrl": "https://www.careerlauncher.com/blogs/ipm/iim-indore-ipmat-cutoff/",
+          "sourceName": "Career Launcher",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "12 / 39 / 125",
+          "sourceUrl": "https://www.careerlauncher.com/blogs/ipm/iim-indore-ipmat-cutoff/",
+          "sourceName": "Career Launcher",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

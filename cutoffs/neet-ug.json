@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "exam": "neet-ug",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "qualifying",
+  "title": "To qualify",
+  "unit": "marks (range; the lower number is the qualifying mark)",
+  "outOf": 720,
+  "note": "Qualifying is far below what a government MBBS seat needs.",
+  "series": [
+    {
+      "label": "General and EWS",
+      "years": [
+        {
+          "year": 2026,
+          "value": "715–213",
+          "sourceUrl": "https://news.careers360.com/neet-ug-2026-cut-offs-rise-category-wise-cut-offs-general-obc-sc-st-mcc-counselling/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "re-conducted exam"
+        },
+        {
+          "year": 2025,
+          "value": "686–144",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "720–162",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "720–137",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "715–117",
+          "sourceUrl": "https://news.careers360.com/neet-2022-result-out-check-category-wise-cutoff-here/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    },
+    {
+      "label": "OBC, SC and ST",
+      "years": [
+        {
+          "year": 2026,
+          "value": "212–177",
+          "sourceUrl": "https://news.careers360.com/neet-ug-2026-cut-offs-rise-category-wise-cut-offs-general-obc-sc-st-mcc-counselling/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "re-conducted exam"
+        },
+        {
+          "year": 2025,
+          "value": "143–113",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "161–127",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "136–107",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "116–93",
+          "sourceUrl": "https://news.careers360.com/neet-2022-result-out-check-category-wise-cutoff-here/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    },
+    {
+      "label": "General PwBD",
+      "years": [
+        {
+          "year": 2026,
+          "value": "212–194",
+          "sourceUrl": "https://news.careers360.com/neet-ug-2026-cut-offs-rise-category-wise-cut-offs-general-obc-sc-st-mcc-counselling/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "re-conducted exam"
+        },
+        {
+          "year": 2025,
+          "value": "143–127",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "161–144",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "136–121",
+          "sourceUrl": "https://medicine.careers360.com/articles/neet-qualifying-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2022,
+          "value": "116–105",
+          "sourceUrl": "https://news.careers360.com/neet-2022-result-out-check-category-wise-cutoff-here/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "exam": "cbse-10",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "qualifying",
+  "title": "To pass",
+  "unit": "percent",
+  "outOf": null,
+  "note": "33% in each subject. The same every year.",
+  "series": [
+    {
+      "label": "All students",
+      "years": [
+        {
+          "year": 2026,
+          "value": "33% in each subject",
+          "sourceUrl": "https://school.careers360.com/articles/cbse-passing-marks-for-class-10-and-12",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

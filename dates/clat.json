@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "exam": "clat",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "exam",
+      "kind": "exam",
+      "label": "CLAT 2027",
+      "date": "2026-12-06",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://law.careers360.com/articles/clat-2027-exam-date",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "exam-2028",
+      "kind": "exam",
+      "label": "CLAT 2028",
+      "date": null,
+      "days": [],
+      "expected": "2027-12",
+      "dateStatus": "expected",
+      "sourceUrl": "https://www.pw.live/law/exams/clat-2028",
+      "sourceName": "Physics Wallah",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "exam": "nift",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "stage-1",
+      "kind": "exam",
+      "label": "NIFT entrance (GAT and CAT)",
+      "date": "2027-01-10",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://design.careers360.com/articles/nift-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "situation-test",
+      "kind": "exam",
+      "label": "NIFT situation test",
+      "date": null,
+      "days": [],
+      "expected": "2027-04",
+      "dateStatus": "expected",
+      "sourceUrl": "https://www.pw.live/design-architecture/exams/nift-exam-2027",
+      "sourceName": "Physics Wallah",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}
