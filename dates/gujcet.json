@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "exam": "gujcet",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "exam",
+      "kind": "exam",
+      "label": "GUJCET",
+      "date": null,
+      "days": [],
+      "expected": "2027-03",
+      "dateStatus": "expected",
+      "sourceUrl": "https://engineering.careers360.com/articles/gujcet-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}

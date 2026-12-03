@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "exam": "mht-cet",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Closing percentile, CAP round 1",
+  "unit": "percentile",
+  "outOf": null,
+  "note": "College-wise, and differs by seat type, gender and home university.",
+  "series": [
+    {
+      "label": "COEP Pune · Computer Engineering",
+      "years": [
+        {
+          "year": 2026,
+          "value": "99.4811770",
+          "sourceUrl": "https://engineering.careers360.com/articles/coep-mht-cet-cutoff-2026-for-cse-it-ece-mechanical-and-other-branches",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "all-category figure"
+        },
+        {
+          "year": 2025,
+          "value": "99.8985029",
+          "sourceUrl": "https://engineering.careers360.com/articles/coep-mht-cet-cutoff-2026-for-cse-it-ece-mechanical-and-other-branches",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "all-category figure"
+        },
+        {
+          "year": 2024,
+          "value": "99.9666110",
+          "sourceUrl": "https://www.coeptech.ac.in/wp-content/uploads/2025/04/Cutoff-Round-1-COEP-Tech.pdf",
+          "sourceName": "COEP Technological University",
+          "official": true,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "GOPENS, 2024-25"
+        }
+      ]
+    }
+  ]
+}

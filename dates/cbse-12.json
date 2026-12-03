@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "exam": "cbse-12",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "practicals",
+      "kind": "practicals",
+      "label": "Class 12 practicals",
+      "date": "2027-01-01",
+      "days": [
+        "2027-01-01",
+        "2027-02-13"
+      ],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://news.careers360.com/cbse-date-sheet-2027-live-updates-class-10-12-board-exam-timetable-released-subject-wise-arts-science-commerce-schedule-news/amp",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "days holds the first and last day; each school sets its own days"
+    },
+    {
+      "key": "boards",
+      "kind": "exam",
+      "label": "Class 12 boards",
+      "date": "2027-02-16",
+      "days": [
+        "2027-02-16",
+        "2027-04-09"
+      ],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://newsonair.gov.in/cbse-releases-date-sheet-for-class-10th-and-12th-board-examinations-2027/",
+      "sourceName": "All India Radio News",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "days holds the first and last paper day; subject-wise papers to be added from the CBSE date sheet PDF"
+    }
+  ]
+}

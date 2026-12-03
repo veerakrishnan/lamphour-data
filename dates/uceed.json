@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "exam": "uceed",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "exam",
+      "kind": "exam",
+      "label": "UCEED",
+      "date": "2027-01-17",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://design.careers360.com/articles/uceed-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}

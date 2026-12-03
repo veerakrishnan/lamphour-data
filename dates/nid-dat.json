@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "exam": "nid-dat",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "form-close",
+      "kind": "form-close",
+      "label": "NID DAT application closes",
+      "date": "2026-11-30",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://admissions.nid.edu/",
+      "sourceName": "NID",
+      "official": true,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "prelims",
+      "kind": "exam",
+      "label": "NID DAT Prelims",
+      "date": "2026-12-20",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://design.careers360.com/articles/nid-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "prelims-result",
+      "kind": "result",
+      "label": "NID DAT Prelims result",
+      "date": "2027-03-16",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://www.pw.live/design-architecture/exams/nid-dat-prelims-2027",
+      "sourceName": "Physics Wallah",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}

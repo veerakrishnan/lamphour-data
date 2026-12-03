@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "exam": "nda-1",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "form-open",
+      "kind": "form-open",
+      "label": "NDA I notification",
+      "date": "2026-12-02",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://competition.careers360.com/articles/upsc-nda-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "UPSC calendar, as reported"
+    },
+    {
+      "key": "form-close",
+      "kind": "form-close",
+      "label": "NDA I application closes",
+      "date": "2026-12-22",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://competition.careers360.com/articles/upsc-nda-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "exam",
+      "kind": "exam",
+      "label": "NDA and NA I",
+      "date": "2027-04-11",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://competition.careers360.com/articles/upsc-nda-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}

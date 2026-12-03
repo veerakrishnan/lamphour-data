@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "exam": "cbse-10",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "boards",
+      "kind": "exam",
+      "label": "Class 10 boards (first exam)",
+      "date": "2027-02-16",
+      "days": [
+        "2027-02-16",
+        "2027-03-09"
+      ],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://newsonair.gov.in/cbse-releases-date-sheet-for-class-10th-and-12th-board-examinations-2027/",
+      "sourceName": "All India Radio News",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "days holds the first and last paper day"
+    },
+    {
+      "key": "second-exam",
+      "kind": "exam",
+      "label": "Class 10 boards (second exam)",
+      "date": null,
+      "days": [],
+      "expected": "2027-05",
+      "dateStatus": "expected",
+      "sourceUrl": "https://www.deccanherald.com/education/cbse-class-10-second-board-exams-from-may-15-check-full-date-sheet-3977853",
+      "sourceName": "Deccan Herald",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "based on 2026"
+    }
+  ]
+}

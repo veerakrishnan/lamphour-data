@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "exam": "wbjee",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Closing rank, open",
+  "unit": "rank",
+  "outOf": null,
+  "note": "Round and quota are not stated for 2023 and 2024.",
+  "series": [
+    {
+      "label": "Jadavpur University · Computer Science",
+      "years": [
+        {
+          "year": 2025,
+          "value": "238 (round 2)",
+          "sourceUrl": "https://engineering.careers360.com/articles/jadavpur-university-wbjee-cut-off-2025-category-wise-cut-off-marks",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "309",
+          "sourceUrl": "https://news.careers360.com/wbjee-result-2025-computer-science-engineering-cut-off-trends-ju-calcutta-university-institute-wise-closing-ranks-wbjeeb-nic-in/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2023,
+          "value": "266",
+          "sourceUrl": "https://news.careers360.com/wbjee-result-2025-computer-science-engineering-cut-off-trends-ju-calcutta-university-institute-wise-closing-ranks-wbjeeb-nic-in/amp",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

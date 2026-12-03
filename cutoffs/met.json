@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "exam": "met",
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "kind": "examples",
+  "title": "Closing rank",
+  "unit": "rank",
+  "outOf": null,
+  "note": "Portals conflict on this series; low confidence.",
+  "series": [
+    {
+      "label": "MIT Manipal · Computer Science",
+      "years": [
+        {
+          "year": 2026,
+          "value": "3441 (round 1)",
+          "sourceUrl": "https://www.careers360.com/colleges/manipal-institute-of-technology-manipal/cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2025,
+          "value": "5606",
+          "sourceUrl": "https://www.careers360.com/colleges/manipal-institute-of-technology-manipal/cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        },
+        {
+          "year": 2024,
+          "value": "956 (round 1)",
+          "sourceUrl": "https://www.careers360.com/colleges/manipal-institute-of-technology-manipal/cut-off",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true,
+          "note": "also reported as 1633"
+        },
+        {
+          "year": 2022,
+          "value": "1505 (final round)",
+          "sourceUrl": "https://engineering.careers360.com/articles/met-cutoff",
+          "sourceName": "Careers360",
+          "official": false,
+          "checkedOn": "2026-12-04",
+          "comparable": true
+        }
+      ]
+    }
+  ]
+}

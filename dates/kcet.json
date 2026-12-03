@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "exam": "kcet",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "exam",
+      "kind": "exam",
+      "label": "KCET",
+      "date": null,
+      "days": [],
+      "expected": "2027-04",
+      "dateStatus": "expected",
+      "sourceUrl": "https://engineering.careers360.com/articles/kcet-2027",
+      "sourceName": "Careers360",
+      "official": false,
+      "checkedOn": "2026-12-04",
+      "note": "2026 was 23–24 Apr"
+    }
+  ]
+}

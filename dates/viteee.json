@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "exam": "viteee",
+  "cycle": 2027,
+  "status": "Collected on 3–4 Dec 2026. An entry with official=false came from a news portal and must be read on the exam body's own page before the app shows it.",
+  "events": [
+    {
+      "key": "form-open",
+      "kind": "form-open",
+      "label": "VITEEE application opens",
+      "date": "2026-10-20",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://viteee.vit.ac.in/",
+      "sourceName": "VIT",
+      "official": true,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "form-close",
+      "kind": "form-close",
+      "label": "VITEEE application closes",
+      "date": "2027-03-31",
+      "days": [],
+      "expected": null,
+      "dateStatus": "official",
+      "sourceUrl": "https://viteee.vit.ac.in/",
+      "sourceName": "VIT",
+      "official": true,
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "key": "exam",
+      "kind": "exam",
+      "label": "VITEEE",
+      "date": "2027-04-27",
+      "days": [
+        "2027-04-27",
+        "2027-04-28",
+        "2027-04-29",
+        "2027-04-30",
+        "2027-05-01",
+        "2027-05-02"
+      ],
+      "expected": null,
+      "dateStatus": "tentative",
+      "sourceUrl": "https://viteee.vit.ac.in/",
+      "sourceName": "VIT",
+      "official": true,
+      "checkedOn": "2026-12-04"
+    }
+  ]
+}
